@@ -36,7 +36,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/automated-sorting-systems.png
 tags:
@@ -511,6 +511,16 @@ common:
         description: >-
           Integration with Zebra, Honeywell, and SICK scanning hardware for
           real-time package identification feeding sortation routing decisions.
+  - type: UsageTerms
+    url: terms/automated-sorting-systems-terms-of-service.yml
+  - type: DataProcessing
+    url: privacy/automated-sorting-systems-privacy-policy.yml
+  - type: Eligibility
+    url: eligibility/automated-sorting-systems-eligibility.yml
+  - type: AIPreferences
+    url: ai-preferences/automated-sorting-systems-ai-preferences.yml
+  - type: DataLicense
+    url: data-license/automated-sorting-systems-data-license.yml
 maintainers:
   - FN: Kin Lane
     email: kin@apievangelist.com
